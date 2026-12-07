@@ -1,0 +1,30 @@
+{
+  "name": "playwrightautomation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "Alltests": "npx playwright test",
+    "E2ETest": "npx playwright test --grep @Run clientPageAuomationPO.spec.js",
+    "sanity": "npx playwright test --grep @Run --config playwright_MultipleBrowser.config.js",
+    "chrome": "npx playwright test --grep @Run --config playwright_MultipleBrowser.config.js --project Chromium",
+    "allureScript": "npx playwright test --grep @Run --config playwright_MultipleBrowser.config.js --project Chromium --reporter=line,allure-playwright",
+    "CucumberDefault" : "npx cucumber-js",
+    "cucumberRegression" : "npx cucumber-js -p regression"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "@types/node": "^25.5.0",
+    "allure-playwright": "^3.13.0",
+    "tsx": "^4.23.15"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^12.9.0",
+    "exceljs": "^3.4.0",
+    "typescript": "^7.0.2"
+  }
+}

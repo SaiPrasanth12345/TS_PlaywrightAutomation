@@ -1,0 +1,9 @@
+Title: Let's Shop
+prodCount: 3
+prodName: ADIDAS ORIGINAL
+prodName: ZARA COAT 3
+prodName: iphone 13 pro
+Product addded to Cart
+Email: abad@gmail.com
+Order Id:  | 6ad5f02393b084c41f5970de | 
+Order Id: 6ad5f02393b084c41f5970de

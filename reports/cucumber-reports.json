@@ -1,0 +1,157 @@
+[
+  {
+    "description": "    Feature Description: Created 2 test cases in samepage for parallel testing \n    (As parallel testing happens for multiple scenarios but not multiple feature files)",
+    "elements": [
+      {
+        "description": "",
+        "id": "ecommerce-website-testing;ecommerce-testing-e2e-flow-for-product",
+        "keyword": "Scenario Outline",
+        "line": 19,
+        "name": "Ecommerce testing E2E flow for Product",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 15173205999
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 144194800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 9,
+            "name": "Login to the Ecommerce Website using \"abad@gmail.com\" and \"P@ssword1\"",
+            "match": {
+              "location": "features\\stepDefinitions\\clientPageAutomation.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7931104400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "Add a product \"iph one 13 pro\" to the cart",
+            "match": {
+              "location": "features\\stepDefinitions\\clientPageAutomation.ts:18"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 9808603900,
+              "error_message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('button>i[class*=\\'shopping-cart\\']~label')\nExpected substring: \u001b[32m\"1\"\u001b[39m\nReceived string:    \u001b[31m\"\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('button>i[class*=\\'shopping-cart\\']~label') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('button>i[class*=\\'shopping-cart\\']~label')\u001b[22m\n\u001b[2m    8 × locator resolved to <label _ngcontent-xag-c38=\"\"></label>\u001b[22m\n\u001b[2m      - unexpected value \"\"\u001b[22m\n\n    at captureRawStack (C:\\Users\\Lenovo\\IdeaProjects\\PlaywrightAutomation\\node_modules\\playwright-core\\lib\\coreBundle.js:9282:17)\n    at callMatcherAsStep (C:\\Users\\Lenovo\\IdeaProjects\\PlaywrightAutomation\\node_modules\\playwright\\lib\\matchers\\expect.js:13316:57)\n    at Object.toContainText (C:\\Users\\Lenovo\\IdeaProjects\\PlaywrightAutomation\\node_modules\\playwright\\lib\\matchers\\expect.js:13308:23)\n    at DashboardPage.validateShoppingCartCount (C:\\Users\\Lenovo\\IdeaProjects\\PlaywrightAutomation\\pageObjects_ts\\DashboardPage.ts:44:46)\n    at World.<anonymous> (C:\\Users\\Lenovo\\IdeaProjects\\PlaywrightAutomation\\features\\stepDefinitions\\clientPageAutomation.ts:21:25)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "Verify the product \"iph one 13 pro\" is displayed in the cart",
+            "match": {
+              "location": "features\\stepDefinitions\\clientPageAutomation.ts:25"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "Enter valid details & place the order",
+            "match": {
+              "location": "features\\stepDefinitions\\clientPageAutomation.ts:31"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "Verify the order \"iph one 13 pro\" present in the Order History Page",
+            "match": {
+              "location": "features\\stepDefinitions\\clientPageAutomation.ts:44"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "Navigate to the Order Summary Page",
+            "match": {
+              "location": "features\\stepDefinitions\\clientPageAutomation.ts:53"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "Verify the order present in the Order Summary Page",
+            "match": {
+              "location": "features\\stepDefinitions\\clientPageAutomation.ts:59"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 23972515999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1308700
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@positive",
+            "line": 6
+          },
+          {
+            "name": "@e2etest",
+            "line": 6
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "ecommerce-website-testing",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Ecommerce Website testing",
+    "tags": [],
+    "uri": "features\\Ecommerce.feature"
+  }
+]

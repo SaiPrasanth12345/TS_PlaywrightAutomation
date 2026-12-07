@@ -1,0 +1,8 @@
+Title: Let's Shop
+prodCount: 3
+prodName: ADIDAS ORIGINAL
+prodName: ZARA COAT 3
+Product addded to Cart
+Email: abad@gmail.com
+Order Id:  | 6ad5f05393b084c41f5971e7 | 
+Order Id: 6ad5f05393b084c41f5971e7

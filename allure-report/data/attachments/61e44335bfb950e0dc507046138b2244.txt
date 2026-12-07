@@ -1,0 +1,15 @@
+Inside Before All Method - 
+Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OWM3ZDNiMGY4NmJhNTFhNjUzMTVkNmMiLCJ1c2VyRW1haWwiOiJhYmFkQGdtYWlsLmNvbSIsInVzZXJNb2JpbGUiOjk5OTk5OTk5OTksInVzZXJSb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3OTI0MDU0NjksImV4cCI6MTgyMzk2MzA2OX0.LcBYWAen0XjMUPcq6RLPor63JjiZPKYhb05sKacrta8
+userId: 69c7d3b0f86ba51a65315d6c
+message: Login Successfully
+---------Performing Create Order through API--------
+Total Orders Count : 1
+Order Id: 6ad5efe193b084c41f596fb4
+product Order Count: 1
+product Order Id: 6960eac0c941646b7a8b3e68
+message: Order Placed Successfully
+---------Injecting Token into Local Storage in Network tab --------
+Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OWM3ZDNiMGY4NmJhNTFhNjUzMTVkNmMiLCJ1c2VyRW1haWwiOiJhYmFkQGdtYWlsLmNvbSIsInVzZXJNb2JpbGUiOjk5OTk5OTk5OTksInVzZXJSb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3OTI0MDU0NjksImV4cCI6MTgyMzk2MzA2OX0.LcBYWAen0XjMUPcq6RLPor63JjiZPKYhb05sKacrta8
+Title: Let's Shop
+prodCount: 3
+---- In ViewOrders Page ----

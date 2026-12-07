@@ -1,0 +1,7 @@
+Title: Let's Shop
+prodCount: 3
+prodName: ADIDAS ORIGINAL
+Product addded to Cart
+Email: abad@gmail.com
+Order Id:  | 6ad5f04193b084c41f597184 | 
+Order Id: 6ad5f04193b084c41f597184

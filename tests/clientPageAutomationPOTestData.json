@@ -1,0 +1,26 @@
+[
+    {
+        "reqProduct": "iphone 13 pro",
+        "email": "abad@gmail.com",
+        "password": "P@ssword1",
+        "copoun": "rahulshettyacademy",
+        "country": "India",
+        "orderCompletionPageTitle": " Thankyou for the order. "
+    },
+    {
+        "reqProduct": "ADIDAS ORIGINAL",
+        "email": "abad@gmail.com",
+        "password": "P@ssword1",
+        "copoun": "rahulshettyacademy",
+        "country": "India",
+        "orderCompletionPageTitle": " Thankyou for the order. "
+    },
+    {
+        "reqProduct": "ZARA COAT 3",
+        "email": "abad@gmail.com",
+        "password": "P@ssword1",
+        "copoun": "rahulshettyacademy",
+        "country": "India",
+        "orderCompletionPageTitle": " Thankyou for the order. "
+    }
+]

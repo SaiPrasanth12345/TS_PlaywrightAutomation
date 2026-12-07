@@ -1,0 +1,10 @@
+dateChoosed1 before Date: 2028-07-25
+dateChoosed1: Mon Jul 24 2028 17:00:00 GMT-0700 (Pacific Daylight Time)
+Day1: 24
+Month1: 7
+Year1: 2028
+dateChoosed before Date: 25 Jul 2028
+dateChoosed: Tue Jul 25 2028 00:00:00 GMT-0700 (Pacific Daylight Time)
+Day: 25
+Month: 7
+Year: 2028
